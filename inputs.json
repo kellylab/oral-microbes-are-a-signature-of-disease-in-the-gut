@@ -1,0 +1,11 @@
+{
+  "datasets/all_taxonomic.zip": "21a6d0256fdf30844275508638868f663aaa1e9ce577be3fa96e10b17ba851b0",
+  "curatedmetagenomicdataloader3/assets/sampleMetadata.csv": "b60c9f6e377d16f28fba3fb8b7c2425ed67e7b51c5426f3a813d246e097eeb49",
+  "scripts/graves/graves_merged_metaphlan_04282023.txt": "b4ae2a59ecf0c9260729a1bd3954c03fdb4a8911592911e19e8912b608617e93",
+  "scripts/graves/graves_sequence_id_to_cohort.csv": "1a16f5f0d64bf23ca23c85c29e96f9e9af84cfd8d680ae7b9d5dbb1759e811e2",
+  "scripts/sicklecell/annotations.txt": "f2719aeda34c70a86542ddf50f0c599317f7b3b6d1517bd3c107a4fe3882c3dd",
+  "scripts/sicklecell/metadata.csv": "457b15b2e2baa15cf148d17cac1f9af8db23902db0bb3824b8a852628111dc27",
+  "scripts/graves/Zhu_2021_Graves_data/41396_2021_1016_MOESM2_ESM.xlsx": "1d536a9fdd665d00c82792a81a20377e8df447a06fdcaad57321fda5bba22b3f",
+  "scripts/graves/Zhu_2021_Graves_data/sequencing_raw_sra_metadata.csv": "558de47c5b129620afb7f045428cb5304e5bea209df1bd9e83d8a4e7baabefe9",
+  "scripts/graves/graves_invasibilitiy_scores_05182023.csv": "5ddf332a88ed0ecff3ecee120480a0e3a4b2c5bc63b3edbbe5571d173946c211"
+}
