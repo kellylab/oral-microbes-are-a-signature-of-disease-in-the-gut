@@ -1,0 +1,79 @@
+{
+  "combined_model": {
+    "features": [
+      "health_fraction",
+      "disease_fraction"
+    ],
+    "coefficients": [
+      -1.0293125604566433,
+      2.8902016178985384
+    ],
+    "intercept": 0.035536803818742385,
+    "parameters": {
+      "C": 1.0,
+      "class_weight": "balanced",
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": 0.0,
+      "max_iter": 1000,
+      "n_jobs": null,
+      "penalty": "deprecated",
+      "random_state": 20260928,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "health_model": {
+    "features": [
+      "health_fraction"
+    ],
+    "coefficients": [
+      -0.9769688313700002
+    ],
+    "intercept": 0.4231186443247381,
+    "parameters": {
+      "C": 1.0,
+      "class_weight": "balanced",
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": 0.0,
+      "max_iter": 1000,
+      "n_jobs": null,
+      "penalty": "deprecated",
+      "random_state": 20260928,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "disease_model": {
+    "features": [
+      "disease_fraction"
+    ],
+    "coefficients": [
+      2.812737791293446
+    ],
+    "intercept": -0.39897123205581186,
+    "parameters": {
+      "C": 1.0,
+      "class_weight": "balanced",
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": 0.0,
+      "max_iter": 1000,
+      "n_jobs": null,
+      "penalty": "deprecated",
+      "random_state": 20260928,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    }
+  }
+}

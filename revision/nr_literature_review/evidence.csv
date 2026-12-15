@@ -1,0 +1,14 @@
+taxon,doi,verification_status,count_health,count_disease
+Clostridium sp CAG 167,10.1016/j.chom.2023.04.007,verified_primary_figure_threshold,1,0
+Clostridium sp CAG 253,10.1016/j.chom.2023.04.007,verified_primary_figure_threshold,1,0
+Firmicutes bacterium CAG 424,10.1016/j.chom.2023.04.007,verified_primary_figure_threshold,0,1
+Butyrivibrio crossotus,10.1186/s12866-023-02991-x,excluded_no_qualifying_species_test_located,0,0
+Lactobacillus gasseri,10.3390/cancers15205019,excluded_after_cutoff,0,0
+Lactobacillus gasseri,,not_eligible_on_available_abstract,0,0
+Blautia sp CAG 257,10.1093/bib/bbaf177,excluded_after_cutoff,0,0
+Blautia sp CAG 257,10.1136/gutjnl-2019-320438,excluded_wrong_comparison,0,0
+Butyrivibrio crossotus,10.1038/s41591-019-0406-6,verified_nonqualifying_adjusted_statistics,0,0
+Lactobacillus gasseri,10.1038/s41591-019-0406-6,verified_nonqualifying_adjusted_statistics,0,0
+Clostridium sp CAG 167,10.1038/s41591-019-0406-6,verified_nonqualifying_adjusted_statistics,0,0
+Butyrivibrio crossotus,10.1038/s41591-019-0458-7,verified_nonqualifying_adjusted_statistics,0,0
+Lactobacillus gasseri,10.1038/s41591-019-0458-7,verified_nonqualifying_adjusted_statistics,0,0
